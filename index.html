@@ -1,104 +1,416 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#241b1a">
-  <title>Wedding Invitation | Iman & Danial</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <main class="invitation-shell">
-    <div class="topline"><span>29 · 08 · 2027</span><span>THE WEDDING OF</span></div>
 
-    <section class="screen active" id="screen-envelope" aria-label="Open invitation">
-      <div class="envelope-scene">
-        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the wedding invitation">
-          <div class="envelope-back"></div>
-          <div class="envelope-insert">
-            <div class="insert-border">
-              <span class="insert-eyebrow">THE WEDDING OF</span>
-              <span class="insert-monogram">I <i>&</i> D</span>
-              <span class="insert-date">29 · 08 · 2027</span>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#3F473B">
+
+    <title>Iman & Danial | Wedding Invitation</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- STYLESHEET -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="invitation-shell">
+
+    <!-- HEADER -->
+    <header class="topline">
+        <span>29 · 08 · 2027</span>
+        <span>THE WEDDING OF</span>
+    </header>
+
+
+    <!-- ================================== -->
+    <!-- PAGE 1: ENVELOPE -->
+    <!-- ================================== -->
+
+    <section class="screen active" id="screen-envelope">
+
+        <div class="envelope-scene">
+
+            <div class="envelope"
+                 id="envelope"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Open wedding invitation">
+
+                <div class="envelope-back"></div>
+
+                <!-- INVITATION INSIDE ENVELOPE -->
+                <div class="envelope-insert">
+
+                    <div class="insert-border">
+
+                        <span class="insert-eyebrow">
+                            THE WEDDING OF
+                        </span>
+
+                        <span class="insert-monogram">
+                            I <i>&</i> D
+                        </span>
+
+                        <span class="insert-date">
+                            29 · 08 · 2027
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- ENVELOPE FLAP -->
+                <div class="envelope-flap"></div>
+
+                <!-- ENVELOPE FRONT -->
+                <div class="envelope-front"></div>
+
+                <!-- WAX SEAL -->
+                <div class="seal">
+                    <img src="assets/seal.svg"
+                         alt="Iman and Danial monogram seal">
+                </div>
+
             </div>
-          </div>
-          <div class="envelope-flap"></div>
-          <div class="envelope-front"></div>
-          <div class="seal">I <span>&</span> D</div>
+
+            <p class="tap-note">
+                TAP TO OPEN YOUR INVITATION
+            </p>
+
         </div>
-        <p class="tap-note">TAP TO OPEN YOUR INVITATION</p>
-      </div>
+
     </section>
+
+
+    <!-- ================================== -->
+    <!-- PAGE 2: WEDDING INVITATION -->
+    <!-- ================================== -->
 
     <section class="screen" id="screen-card">
-      <div class="paper-card invitation-card">
-        <span class="eyebrow">Together with our families</span>
-        <p class="script-heading">With joyful hearts</p>
-        <p class="copy">We cordially invite you to celebrate the wedding of</p>
-        <h1>Iman <span>&</span> Danial</h1>
-        <div class="ornament">✦</div>
-        <p class="copy">Sunday, 29 August 2027</p>
-        <p class="copy small-copy">Your presence would mean so much to us<br>as we begin this beautiful chapter together.</p>
-        <button class="next-button" data-next="screen-date">CONTINUE <span>→</span></button>
-      </div>
+
+        <div class="paper-card invitation-card">
+
+            <span class="eyebrow">
+                TOGETHER WITH OUR FAMILIES
+            </span>
+
+            <p class="script-heading">
+                With joyful hearts
+            </p>
+
+            <p class="copy">
+                We cordially invite you to celebrate
+                the wedding of
+            </p>
+
+            <h1>
+                Iman <span>&</span> Danial
+            </h1>
+
+            <div class="ornament">✦</div>
+
+            <p class="copy">
+                Sunday, 29 August 2027
+            </p>
+
+            <p class="copy small-copy">
+                Your presence would mean so much to us
+                as we begin this beautiful chapter together.
+            </p>
+
+
+            <!-- NAVIGATION -->
+            <div class="page-navigation">
+
+                <button class="nav-back"
+                        data-back="screen-envelope">
+                    ← BACK
+                </button>
+
+                <button class="nav-next"
+                        data-next="screen-date">
+                    NEXT →
+                </button>
+
+            </div>
+
+        </div>
+
     </section>
+
+
+    <!-- ================================== -->
+    <!-- PAGE 3: DATE & COUNTDOWN -->
+    <!-- ================================== -->
 
     <section class="screen" id="screen-date">
-      <div class="section-panel date-panel">
-        <span class="eyebrow">Save the date</span>
-        <p class="script-heading">A day to remember</p>
-        <div class="date-number">29 <span> AUGUST </span> 2027</div>
-        <p class="weekday">SUNDAY</p>
-        <div class="countdown" aria-live="polite">
-          <div><strong id="days">---</strong><span>DAYS</span></div>
-          <div><strong id="hours">--</strong><span>HOURS</span></div>
-          <div><strong id="minutes">--</strong><span>MINUTES</span></div>
-          <div><strong id="seconds">--</strong><span>SECONDS</span></div>
+
+        <div class="section-panel date-panel">
+
+            <span class="eyebrow">
+                SAVE THE DATE
+            </span>
+
+            <p class="script-heading">
+                A day to remember
+            </p>
+
+            <div class="date-number">
+                29 <span>AUGUST</span> 2027
+            </div>
+
+            <p class="weekday">
+                SUNDAY
+            </p>
+
+
+            <!-- COUNTDOWN -->
+            <div class="countdown">
+
+                <div>
+                    <strong id="days">---</strong>
+                    <span>DAYS</span>
+                </div>
+
+                <div>
+                    <strong id="hours">--</strong>
+                    <span>HOURS</span>
+                </div>
+
+                <div>
+                    <strong id="minutes">--</strong>
+                    <span>MINUTES</span>
+                </div>
+
+                <div>
+                    <strong id="seconds">--</strong>
+                    <span>SECONDS</span>
+                </div>
+
+            </div>
+
+            <p class="small-copy">
+                Counting down to the beginning of our forever.
+            </p>
+
+
+            <!-- GOOGLE CALENDAR -->
+            <a class="outline-button"
+               id="calendar-link"
+               href="#"
+               target="_blank"
+               rel="noopener">
+
+                + ADD TO GOOGLE CALENDAR
+
+            </a>
+
+
+            <!-- NAVIGATION -->
+            <div class="page-navigation">
+
+                <button class="nav-back"
+                        data-back="screen-card">
+                    ← BACK
+                </button>
+
+                <button class="nav-next"
+                        data-next="screen-location">
+                    NEXT →
+                </button>
+
+            </div>
+
         </div>
-        <p class="small-copy">Counting down to the beginning of our forever.</p>
-        <a class="outline-button" id="calendar-link" href="#" target="_blank" rel="noopener">＋ ADD TO GOOGLE CALENDAR</a>
-        <button class="next-button" data-next="screen-location">NEXT: LOCATION <span>→</span></button>
-      </div>
+
     </section>
+
+
+    <!-- ================================== -->
+    <!-- PAGE 4: WEDDING LOCATION -->
+    <!-- ================================== -->
 
     <section class="screen" id="screen-location">
-      <div class="location-panel">
-        <div class="venue-photo" role="img" aria-label="Wedding venue photograph"></div>
-        <div class="location-copy">
-          <span class="eyebrow">The celebration</span>
-          <p class="script-heading">Where to find us</p>
-          <h2>Kebun by Brick and Glass</h2>
-          <p class="copy" id="venue-address">[Add the full venue address here]</p>
-          <div class="map-actions">
-            <a class="outline-button" id="maps-link" href="#" target="_blank" rel="noopener">GOOGLE MAPS ↗</a>
-            <a class="outline-button" id="waze-link" href="#" target="_blank" rel="noopener">OPEN IN WAZE ↗</a>
-          </div>
-          <button class="next-button" data-next="screen-dresscode">NEXT: DRESS CODE <span>→</span></button>
+
+        <div class="location-panel">
+
+            <!-- VENUE IMAGE -->
+            <div class="venue-photo">
+
+                <img src="assets/venue.svg"
+                     alt="Wedding venue">
+
+            </div>
+
+
+            <div class="location-copy">
+
+                <span class="eyebrow">
+                    THE CELEBRATION
+                </span>
+
+                <p class="script-heading">
+                    Where to find us
+                </p>
+
+                <h2>
+                    Kebun by Brick and Glass
+                </h2>
+
+                <p class="copy" id="venue-address">
+                    [Insert full venue address]
+                </p>
+
+
+                <!-- GOOGLE MAPS & WAZE -->
+                <div class="map-actions">
+
+                    <a class="outline-button"
+                       id="maps-link"
+                       href="#"
+                       target="_blank"
+                       rel="noopener">
+
+                        GOOGLE MAPS ↗
+
+                    </a>
+
+                    <a class="outline-button"
+                       id="waze-link"
+                       href="#"
+                       target="_blank"
+                       rel="noopener">
+
+                        OPEN IN WAZE ↗
+
+                    </a>
+
+                </div>
+
+
+                <!-- NAVIGATION -->
+                <div class="page-navigation">
+
+                    <button class="nav-back"
+                            data-back="screen-date">
+                        ← BACK
+                    </button>
+
+                    <button class="nav-next"
+                            data-next="screen-dresscode">
+                        NEXT →
+                    </button>
+
+                </div>
+
+            </div>
+
         </div>
-      </div>
+
     </section>
+
+
+    <!-- ================================== -->
+    <!-- PAGE 5: DRESS CODE -->
+    <!-- ================================== -->
 
     <section class="screen" id="screen-dresscode">
-      <div class="section-panel dress-panel">
-        <span class="eyebrow">For our special day</span>
-        <p class="script-heading">The dress code</p>
-        <h2>Elegant & timeless</h2>
-        <p class="copy">We would love our guests to dress in the wedding palette.</p>
-        <div class="swatches" aria-label="Wedding colour palette">
-          <span title="Soft white"></span><span title="Cream"></span><span title="Muted blush"></span><span title="Burgundy"></span><span title="Deep burgundy"></span>
+
+        <div class="section-panel dress-panel">
+
+            <!-- FLORAL DECORATION -->
+            <img class="floral-decoration"
+                 src="assets/floral.svg"
+                 alt="Botanical decoration">
+
+
+            <span class="eyebrow">
+                FOR OUR SPECIAL DAY
+            </span>
+
+            <p class="script-heading">
+                The dress code
+            </p>
+
+            <h2>
+                Elegant & Timeless
+            </h2>
+
+            <p class="copy">
+                We would love our guests to dress
+                in our wedding colour palette.
+            </p>
+
+
+            <!-- COLOUR PALETTE -->
+            <div class="swatches">
+
+                <span title="Warm Ivory"></span>
+
+                <span title="Sage Green"></span>
+
+                <span title="Moss Green"></span>
+
+                <span title="Earthy Brown"></span>
+
+                <span title="Deep Olive"></span>
+
+            </div>
+
+            <p class="small-copy">
+                Suggested colours: sage, olive, moss green,
+                earthy brown and warm neutrals.
+            </p>
+
+
+            <!-- CLOSING MONOGRAM -->
+            <div class="closing-mark">
+                I <span>&</span> D
+            </div>
+
+            <p class="script-heading closing-script">
+                We can't wait to celebrate with you.
+            </p>
+
+
+            <!-- NAVIGATION -->
+            <div class="page-navigation">
+
+                <button class="nav-back"
+                        data-back="screen-location">
+                    ← BACK
+                </button>
+
+                <button class="nav-next"
+                        data-next="screen-envelope">
+                    RETURN TO COVER ↗
+                </button>
+
+            </div>
+
         </div>
-        <p class="small-copy">Please keep your attire comfortable, modest and celebration-ready.</p>
-        <div class="closing-mark">I <span>&</span> D</div>
-        <p class="script-heading closing-script">We can’t wait to celebrate with you.</p>
-        <button class="next-button" data-next="screen-envelope">BACK TO COVER <span>↺</span></button>
-      </div>
+
     </section>
 
-    <footer>MADE WITH LOVE · 2027</footer>
-  </main>
-  <script src="script.js"></script>
+
+    <!-- FOOTER -->
+    <footer>
+        MADE WITH LOVE · 2027
+    </footer>
+
+</main>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
 </body>
 </html>
